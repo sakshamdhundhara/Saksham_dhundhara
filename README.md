@@ -5,7 +5,7 @@
 I love building responsive web applications, exploring AI-powered developer tools, and solving Data Structures & Algorithms problems in C++. Beyond coding, I'm passionate about capturing moments through photography and bringing stories to life with video editing.
 
 ---
-
+ 
 ### 👨‍💻 About Me
 - 🔭 **Currently working on:** Full-stack web applications and AI-integrated projects
 - 🌱 **Currently learning:** React.js, Node.js, and advanced Backend Architecture
